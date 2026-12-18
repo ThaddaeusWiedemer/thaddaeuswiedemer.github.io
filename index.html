@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- TODO(security): frame-ancestors and X-Frame-Options cannot be enforced via HTML meta tags on GitHub Pages static hosting; configure at the CDN/proxy layer if clickjacking protection is required for this public static site. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; media-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none';">
+  <meta name="google-site-verification" content="5E2jA_bnOioxgY2WuYz-OTZSZpbFS4tPBsg7TCzpLho">
+  <title>Thaddäus Wiedemer</title>
+  <meta name="description" content="Research Scientist at Google DeepMind Zürich and PhD candidate at IMPRS-IS. Researching generative video models for general visual intelligence.">
+  <meta name="author" content="Thaddäus Wiedemer">
+  <link rel="canonical" href="https://thwiedemer.com/">
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Thaddäus Wiedemer">
+  <meta property="og:description" content="Research Scientist at Google DeepMind Zürich and PhD candidate at IMPRS-IS.">
+  <meta property="og:url" content="https://thwiedemer.com/">
+  <meta property="og:image" content="https://thwiedemer.com/assets/avatar.jpg">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:site" content="@thwiedemer">
+  <meta name="twitter:creator" content="@thwiedemer">
+  <meta name="twitter:title" content="Thaddäus Wiedemer">
+  <meta name="twitter:description" content="Research Scientist at Google DeepMind Zürich and PhD candidate at IMPRS-IS.">
+  <script src="theme-init.js"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">Thaddäus Wiedemer</a>
+      <div class="header-right">
+        <nav id="primary-nav" class="nav-links" aria-label="Primary">
+          <a class="nav-link active" href="index.html" aria-current="page">Publications</a>
+          <a class="nav-link" href="talks.html">Talks</a>
+          <a class="nav-link" href="media.html">Media</a>
+          <a class="nav-link" href="experience.html">Experience</a>
+          <a class="nav-link" href="students.html">Students</a>
+        </nav>
+        <button id="theme-toggle" type="button" class="theme-toggle" aria-label="Toggle dark mode" title="Toggle light / dark mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+        <button id="menu-toggle" type="button" class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-nav">
+          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section id="top" class="hero">
+    <canvas id="hero-canvas" class="hero-canvas" aria-hidden="true"></canvas>
+    <div class="container hero-inner">
+      <div class="profile-col">
+        <img class="avatar" src="assets/avatar.jpg" width="148" height="148" alt="Thaddäus Wiedemer" loading="eager">
+        <h1 class="profile-name">Thaddäus Wiedemer</h1>
+        <p class="profile-role">Research Scientist</p>
+        <p class="profile-affiliation">Google DeepMind · Zürich</p>
+
+        <div class="social-row" aria-label="Profiles">
+          <!-- 1. Google Scholar -->
+          <a class="social-link" href="https://scholar.google.com/citations?user=aeCiRSYAAAAJ" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar" title="Google Scholar">
+            <svg viewBox="0 0 384 512" fill="currentColor" shape-rendering="geometricPrecision" aria-hidden="true">
+              <path d="M343.759 106.662V79.43L363.524 64h-213.89L20.476 176.274h85.656c-.155 2.125-.219 4.046-.219 6.225 0 20.845 7.219 38.087 21.672 51.861 14.453 13.797 32.251 20.648 53.327 20.648 4.923 0 9.751-.368 14.438-1.024-2.907 6.501-4.375 12.523-4.375 18.142 0 9.875 4.499 20.43 13.467 31.642-39.234 2.671-68.061 9.733-86.437 21.163-10.531 6.499-19 14.704-25.39 24.531-6.391 9.899-9.578 20.515-9.578 31.962 0 9.648 2.062 18.336 6.219 26.062 4.157 7.726 9.578 14.07 16.312 18.984 6.718 4.968 14.469 9.101 23.219 12.469 8.734 3.344 17.406 5.719 26.061 7.063 8.627 1.342 17.205 1.999 25.706 1.999 13.469 0 26.954-1.734 40.547-5.187 13.562-3.485 26.28-8.641 38.171-15.493 11.859-6.805 21.515-16.087 28.922-27.718 7.39-11.68 11.095-24.805 11.095-39.336 0-11.016-2.25-21.039-6.75-30.141-4.469-9.072-9.938-16.541-16.453-22.344-6.501-5.813-13-11.155-19.515-15.968-6.501-4.845-12-9.751-16.469-14.813-4.485-5.047-6.734-10.054-6.734-14.984 0-4.921 1.734-9.672 5.216-14.266 3.455-4.61 7.674-9.048 12.61-13.306 4.938-4.249 9.875-8.968 14.797-14.133 4.921-5.147 9.141-11.827 12.61-20.008 3.485-8.179 5.203-17.445 5.203-27.757 0-13.453-2.547-24.461-7.547-33.313-.594-1.022-1.218-1.803-1.875-3.022l56.907-46.672v17.119c-7.394.93-6.624 5.346-6.624 10.635v128.667c0 5.958 4.875 10.834 10.834 10.834h3.989c5.958 0 10.834-4.875 10.834-10.834V117.293c0-5.277.777-9.688-6.562-10.63zm-107.36 222.479c1.141.75 3.704 2.781 7.718 6.038 4.05 3.243 6.797 5.696 8.266 7.414 1.439 1.664 3.579 4.165 6.376 7.547 2.813 3.374 4.718 6.304 5.719 8.734 1 2.477 2.016 5.461 3.046 8.946.986 3.445 1.485 6.976 1.485 10.562 0 17.048-6.563 29.68-19.656 37.859-13.125 8.181-28.767 12.274-46.938 12.274-9.187 0-18.203-1.093-27.062-3.195-8.843-2.117-17.312-5.336-25.39-9.602-8.078-4.258-14.578-10.203-19.501-17.797-4.938-7.64-7.406-16.415-7.406-26.25 0-10.32 2.797-19.29 8.422-26.906 5.593-7.626 12.938-13.392 22.032-17.315 9.062-3.946 18.249-6.742 27.562-8.398 9.312-1.702 18.797-2.555 28.438-2.555 4.469 0 7.936.251 10.405.696.455.219 3.032 2.07 7.735 5.563 4.704 3.462 7.626 5.595 8.75 6.384zm-3.358-100.578c-7.406 8.859-17.735 13.288-30.954 13.288-11.859 0-22.298-4.765-31.266-14.312-9-9.523-15.422-20.328-19.344-32.431-3.938-12.109-5.906-23.984-5.906-35.648 0-13.694 3.595-25.352 10.781-34.976 7.187-9.65 17.499-14.485 30.938-14.485 11.875 0 22.374 5.038 31.437 15.157 9.094 10.085 15.61 21.413 19.517 33.968 3.922 12.539 5.873 24.53 5.873 35.984 0 13.447-3.703 24.61-11.077 33.454z"/>
+            </svg>
+          </a>
+          <!-- 2. arXiv -->
+          <a class="social-link" href="https://arxiv.org/search/cs?searchtype=author&amp;query=Wiedemer%2C+T" target="_blank" rel="noopener noreferrer" aria-label="arXiv" title="arXiv">
+            <svg viewBox="0 0 448 512" fill="currentColor" shape-rendering="geometricPrecision" aria-hidden="true">
+              <g transform="matrix(1.55,0,0,-1.55,-123.2,553.6)">
+                <path d="m 119.65,351.996 c -5.85,0.135 -11.194,-3.299 -13.502,-8.676 -2.196,-5.271 -0.619,-8.967 4.197,-15.865 7.055,-10.38 78.824,-96.563 78.824,-96.563 l -15.883,-14.863 c -13.381,-13.378 -13.956,-31.333 -1.51,-43.775 l 18.492,-17.613 -51.598,-63.377 c -4.006,-4.268 -6.485,-11.756 -4.248,-17.131 2.278,-5.536 7.697,-9.129 13.684,-9.07 3.834,0.096 7.433,1.874 9.838,4.861 l 61.369,57.057 94.576,-90.07 c 3.194,-3.084 7.443,-4.84 11.883,-4.91 1.604,0.004 3.198,0.245 4.732,0.715 5.779,1.806 10.249,6.418 11.871,12.252 1.3,5.474 -0.276,11.233 -4.182,15.283 l -83.086,100.012 14.879,13.834 c 11.096,10.003 11.154,27.391 0.127,37.469 l -16.295,15.631 56.256,66.443 0.074,0.086 0.066,0.09 c 5.027,6.531 7.432,11.562 4.84,17.94 -3.134,5.969 -8.697,10.29 -15.256,11.852 -0.677,0.091 -1.359,0.136 -2.043,0.137 l -0.004,-0.012 c -4.429,-0.271 -8.61,-2.131 -11.775,-5.24 l -0.131,-0.107 -0.123,-0.111 -65.207,-59.127 -89.897,86.24 c 0,0 -5.334,6.478 -10.971,6.611 z m 178.104,-33.041 c 0.479,-0.002 0.957,-0.033 1.432,-0.096 4.843,-1.333 8.956,-4.54 11.432,-8.91 1.449,-3.563 1.003,-6.457 -4.197,-13.215 l -56.059,-66.219 -26.375,25.303 64.955,58.906 c 2.339,2.415 5.465,3.911 8.813,4.217 v 0.014 z M 192.436,227.402 334.446,57.244 c 2.787,-3.489 4.529,-6.979 3.342,-10.912 -1.161,-4.303 -4.435,-7.718 -8.686,-9.057 -1.081,-0.334 -2.205,-0.504 -3.336,-0.506 -3.208,0.076 -6.27,1.356 -8.576,3.588 l -142.033,135.285 c -11.172,11.172 -9.482,26.02 1.393,36.895 z"/>
+              </g>
+            </svg>
+          </a>
+          <!-- 3. X -->
+          <a class="social-link" href="https://x.com/thwiedemer" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)" title="X">
+            <svg viewBox="0 0 24 24" fill="currentColor" shape-rendering="geometricPrecision" aria-hidden="true">
+              <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+            </svg>
+          </a>
+          <!-- 4. Bluesky -->
+          <a class="social-link" href="https://bsky.app/profile/thwiedemer.bsky.social" target="_blank" rel="noopener noreferrer" aria-label="Bluesky" title="Bluesky">
+            <svg viewBox="0 0 24 24" fill="currentColor" shape-rendering="geometricPrecision" aria-hidden="true">
+              <path d="M12 10.8c-1.087-2.114-4.046-6.053-6.798-7.995C2.566.944 1.561 1.266.902 1.565.139 1.908 0 3.08 0 3.768c0 .69.378 5.65.624 6.479.815 2.736 3.713 3.66 6.383 3.364.136-.02.275-.039.415-.056-.138.022-.276.04-.415.056-3.912.58-7.387 2.005-2.83 7.078 5.013 5.19 6.87-1.113 7.823-4.308.953 3.195 2.05 9.271 7.733 4.308 4.267-4.308 1.172-6.498-2.74-7.078a8.741 8.741 0 0 1-.415-.056c.14.017.279.036.415.056 2.67.297 5.568-.628 6.383-3.364.246-.828.624-5.79.624-6.478 0-.69-.139-1.861-.902-2.206-.659-.298-1.664-.62-4.3 1.24C16.046 4.748 13.087 8.687 12 10.8z"/>
+            </svg>
+          </a>
+          <!-- 5. GitHub -->
+          <a class="social-link" href="https://github.com/ThaddaeusWiedemer" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor" shape-rendering="geometricPrecision" aria-hidden="true">
+              <path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.53 2.87 8.37 6.84 9.73.5.09.68-.22.68-.49 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05A9.38 9.38 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.59.69.49A10.02 10.02 0 0 0 22 12.26C22 6.58 17.52 2 12 2z"/>
+            </svg>
+          </a>
+          <!-- 6. LinkedIn -->
+          <a class="social-link" href="https://www.linkedin.com/in/thaddaeuswiedemer/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor" shape-rendering="geometricPrecision" aria-hidden="true">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+            </svg>
+          </a>
+          <!-- 7. Email (envelope / letter icon) -->
+          <a class="social-link" href="mailto:thwiedemer@google.com" aria-label="Email" title="Email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" shape-rendering="geometricPrecision" aria-hidden="true">
+              <rect x="2.5" y="4.5" width="19" height="15" rx="2.2"/>
+              <path d="m3.5 6.5 8.5 6 8.5-6"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="bio-col">
+        <p>I am a Research Scientist at <a href="https://deepmind.google/" target="_blank" rel="noopener noreferrer">Google DeepMind</a> in Zürich and a PhD candidate in the <a href="https://imprs.is.mpg.de/" target="_blank" rel="noopener noreferrer">International Max Planck Research School for Intelligent Systems (IMPRS-IS)</a>.</p>
+        <p>My current research investigates <em>generative video models for general visual intelligence</em>.</p>
+        <p>The underlying theme of my PhD was how to learn robust representations—a topic I explored theoretically and empirically in large vision-language, language, and video models. Throughout this time, I was fortunate to work with and be guided by <a href="https://brendel-group.github.io/" target="_blank" rel="noopener noreferrer">Wieland Brendel</a> and <a href="https://bethgelab.org/" target="_blank" rel="noopener noreferrer">Matthias Bethge</a> at the Max Planck Institute for Intelligent Systems and the University of Tübingen, as well as <a href="https://robertgeirhos.com/" target="_blank" rel="noopener noreferrer">Robert Geirhos</a> and <a href="https://priyankjaini.github.io/" target="_blank" rel="noopener noreferrer">Priyank Jaini</a> during my 2025 internship at Google DeepMind Toronto.</p>
+        <a class="cv-btn" href="uploads/cv-thaddaus-wiedemer.pdf" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3v12m0 0-4-4m4 4 4-4"/>
+            <path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/>
+          </svg>
+          <span>Download CV</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <main class="container main-content">
+    <noscript>
+      <p>JavaScript is required to render the publication list.</p>
+    </noscript>
+
+    <section id="publications" aria-labelledby="publications-heading">
+      <div class="section-header">
+        <h2 id="publications-heading" class="section-title">Publications</h2>
+        <span class="section-note">* equal contribution</span>
+      </div>
+      <div id="publications-list"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="footer-year">2026</span> Thaddäus Wiedemer</span>
+      <a href="#top" class="footer-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="topo-data.js" defer></script>
+  <script src="hero-shader.js" defer></script>
+  <script src="data.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
