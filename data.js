@@ -987,6 +987,15 @@ window.SITE_DATA = {
   ],
   "media": [
     {
+      "date": "Dec 2026",
+      "title": "Researchers gave this AI a fifth grade education. Could it learn to pass eighth grade tests?",
+      "outlet": "Science",
+      "paper": "LittleLearner",
+      "url": "https://www.science.org/content/article/researchers-gave-ai-fifth-grade-education-could-it-learn-pass-eighth-grade-tests",
+      "kind": "article",
+      "pubId": "li-2026-littlelearner"
+    },
+    {
       "date": "Aug 2026",
       "title": "What happens when an LLM never sees material beyond fifth grade?",
       "outlet": "Hacker News (Front Page)",
